@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+.input-field{
+    @apply border-2 border-gray-300 bg-cyan-100 h-10 px-10 pr-16 mr-2 rounded text-sm focus:ring-2 focus:ring-indigo-500 transition focus:outline-none;
+}
+
+.add-btn {
+    @apply bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded;
+}
+.edit-btn {
+    @apply bg-indigo-500 hover:bg-indigo-700 text-white font-bold py-2 px-4 rounded;
+}
+.delete-btn {
+    @apply bg-red-500 hover:bg-red-700 text-white font-bold py-2 px-4 rounded;
+}
+.save-btn {
+    @apply bg-indigo-500 hover:bg-indigo-700 text-white font-bold py-2 px-4 rounded;
+}
